@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EliteFit Home | Équipements Sport Maison – Abidjan</title>
+  <meta name="description" content="EliteFit Home – Équipements de sport à domicile et nutrition sportive. Livraison gratuite à Abidjan. Faites du sport chez vous, économisez du temps et de l'argent." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <span>🚚 Livraison gratuite à Abidjan · Free delivery in Abidjan &nbsp;|&nbsp; Offre de lancement – Launch offer</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">EF</div>
+        <div class="logo-text">
+          <span class="logo-main">EliteFit</span>
+          <span class="logo-sub">HOME</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#produits">Shop / Boutique</a>
+        <a href="#nutrition">Nutrition</a>
+        <a href="#pourquoi">About</a>
+        <a href="#blog">Blog</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-switch" onclick="toggleLang()">FR / EN</button>
+        <button class="cart-btn">🛒 <span class="cart-count">0</span></button>
+        <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">🏆 #1 Home Fitness · Abidjan</div>
+      <h1 class="hero-title">
+        TRANSFORME<br/>
+        <span class="accent">TON CORPS</span><br/>
+        CHEZ TOI.
+      </h1>
+      <p class="hero-sub">
+        Plus besoin de salle de sport. Nos équipements premium te permettent de t'entraîner chez toi — <strong>moins cher, plus efficace, à ton rythme.</strong>
+      </p>
+      <div class="hero-cta">
+        <a href="#produits" class="btn-primary">Voir les produits →</a>
+        <a href="#pourquoi" class="btn-ghost">Pourquoi EliteFit ?</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Clients satisfaits</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">-60%</span><span class="stat-label">Vs abonnement salle</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">24h</span><span class="stat-label">Livraison Abidjan</span></div>
+      </div>
+    </div>
+    <div class="hero-image-col">
+      <div class="hero-img-placeholder">
+        <div class="hero-img-inner">
+          <div class="athlete-silhouette"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories section" id="produits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nos Collections</span>
+        <h2>Tout ce qu'il te faut <span class="accent">à la maison</span></h2>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card cat-main">
+          <div class="cat-img cat-img-1"></div>
+          <div class="cat-info">
+            <h3>Équipements<br/>de Musculation</h3>
+            <p>Barres de traction, supports à pompes, bandes élastiques, kettlebells…</p>
+            <a href="#equipements" class="cat-link">Découvrir →</a>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img cat-img-2"></div>
+          <div class="cat-info">
+            <h3>Cardio &amp;<br/>Mobilité</h3>
+            <p>Cordes à sauter, roues abdominales, tapis de yoga…</p>
+            <a href="#cardio" class="cat-link">Découvrir →</a>
+          </div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-img cat-img-3"></div>
+          <div class="cat-info">
+            <h3>Nutrition<br/>Sportive</h3>
+            <p>Protéines Whey, BCAA, créatine, vitamines et compléments…</p>
+            <a href="#nutrition" class="cat-link">Découvrir →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="products section" id="equipements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Bestsellers</span>
+        <h2>Nos produits <span class="accent">phares</span></h2>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" onclick="filterProducts('all', this)">Tout voir</button>
+        <button class="filter-btn" onclick="filterProducts('equipment', this)">Équipements</button>
+        <button class="filter-btn" onclick="filterProducts('nutrition', this)">Nutrition</button>
+        <button class="filter-btn" onclick="filterProducts('accessory', this)">Accessoires</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-cat="equipment">
+          <div class="product-badge">Bestseller</div>
+          <div class="product-img p-img-1">
+            <button class="quick-add" onclick="addToCart(this, 'Barre de Traction Murale')">+ Ajouter</button>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Équipement</span>
+            <h4>Barre de Traction Murale Pro</h4>
+            <p class="product-desc">Multi-grip, charge max 150kg, installation facile sans percer</p>
+            <div class="product-price">
+              <span class="price-new">29 900 FCFA</span>
+              <span class="price-old">45 000 FCFA</span>
+            </div>
+            <div class="product-stars">★★★★★ <span>(48)</span></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="equipment">
+          <div class="product-img p-img-2">
+            <button class="quick-add" onclick="addToCart(this, 'Supports Push-Up')">+ Ajouter</button>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Équipement</span>
+            <h4>Supports Push-Up Rotatifs</h4>
+            <p class="product-desc">Rotation 360°, poignées ergonomiques, antidérapants</p>
+            <div class="product-price">
+              <span class="price-new">8 500 FCFA</span>
+              <span class="price-old">12 000 FCFA</span>
+            </div>
+            <div class="product-stars">★★★★★ <span>(112)</span></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="equipment">
+          <div class="product-badge sale">Promo</div>
+          <div class="product-img p-img-3">
+            <button class="quick-add" onclick="addToCart(this, 'Kit Bandes Élastiques')">+ Ajouter</button>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Équipement</span>
+            <h4>Kit Bandes Élastiques (5 niveaux)</h4>
+            <p class="product-desc">Du débutant à l'avancé — full body workout</p>
+            <div class="product-price">
+              <span class="price-new">11 000 FCFA</span>
+              <span class="price-old">18 000 FCFA</span>
+            </div>
+            <div class="product-stars">★★★★☆ <span>(76)</span></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="nutrition">
+          <div class="product-img p-img-4">
+            <button class="quick-add" onclick="addToCart(this, 'Whey Protéine')">+ Ajouter</button>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Nutrition</span>
+            <h4>Whey Protéine Premium 2kg</h4>
+            <p class="product-desc">24g de protéines / dose · Chocolat, Vanille, Fraise</p>
+            <div class="product-price">
+              <span class="price-new">38 000 FCFA</span>
+              <span class="price-old">52 000 FCFA</span>
+            </div>
+            <div class="product-stars">★★★★★ <span>(93)</span></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="accessory">
+          <div class="product-img p-img-5">
+            <button class="quick-add" onclick="addToCart(this, 'Roue Abdominale')">+ Ajouter</button>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Accessoire</span>
+            <h4>Roue Abdominale Double</h4>
+            <p class="product-desc">Renforcement core complet, genouillère incluse</p>
+            <div class="product-price">
+              <span class="price-new">6 000 FCFA</span>
+            </div>
+            <div class="product-stars">★★★★☆ <span>(34)</span></div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="nutrition">
+          <div class="product-badge">Nouveau</div>
+          <div class="product-img p-img-6">
+            <button class="quick-add" onclick="addToCart(this, 'BCAA Acides Aminés')">+ Ajouter</button>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Nutrition</span>
+            <h4>BCAA Acides Aminés 300g</h4>
+            <p class="product-desc">Récupération musculaire optimale, goût tropical</p>
+            <div class="product-price">
+              <span class="price-new">18 500 FCFA</span>
+            </div>
+            <div class="product-stars">★★★★★ <span>(21)</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="products-cta">
+        <a href="#" class="btn-outline">Voir tous les produits →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us section" id="pourquoi">
+    <div class="container">
+      <div class="why-us-inner">
+        <div class="why-us-text">
+          <span class="section-tag">Pourquoi nous ?</span>
+          <h2>Le sport à domicile,<br/><span class="accent">c'est plus intelligent.</span></h2>
+          <p>La salle de sport coûte cher, prend du temps et ne t'appartient pas. EliteFit Home te donne accès aux mêmes résultats — depuis ton salon, ton balcon ou ta cour.</p>
+
+          <div class="why-list">
+            <div class="why-item">
+              <div class="why-icon">💰</div>
+              <div>
+                <strong>Économise jusqu'à 60%</strong>
+                <p>Un abonnement salle = 240 000 FCFA/an. Nos équipements te servent à vie pour une fraction du prix.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon">⏱️</div>
+              <div>
+                <strong>Gagne du temps chaque jour</strong>
+                <p>Fini les trajets, les files d'attente, les horaires contraignants. Tu t'entraînes quand tu veux.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon">🏠</div>
+              <div>
+                <strong>Compact &amp; efficace</strong>
+                <p>Nos équipements sont conçus pour de petits espaces. Pas besoin d'une grande salle.</p>
+              </div>
+            </div>
+            <div class="why-item">
+              <div class="why-icon">🚀</div>
+              <div>
+                <strong>Livraison rapide à Abidjan</strong>
+                <p>Livraison gratuite en 24h dans toute la ville d'Abidjan. Commande aujourd'hui, entraîne-toi demain.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-us-visual">
+          <div class="stats-card">
+            <div class="big-stat">
+              <span class="big-num">500+</span>
+              <span class="big-label">Clients actifs à Abidjan</span>
+            </div>
+            <div class="stats-row">
+              <div class="mini-stat">
+                <span>4.9/5</span>
+                <small>Satisfaction</small>
+              </div>
+              <div class="mini-stat">
+                <span>24h</span>
+                <small>Livraison</small>
+              </div>
+              <div class="mini-stat">
+                <span>-60%</span>
+                <small>Vs salle</small>
+              </div>
+            </div>
+            <div class="guarantee-box">
+              <span>✅</span>
+              <p><strong>Garantie 30 jours</strong><br/>Satisfait ou remboursé — sans question.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAUNCH BANNER -->
+  <section class="launch-banner">
+    <div class="container launch-inner">
+      <div class="launch-text">
+        <h2>🚚 Livraison gratuite à Abidjan</h2>
+        <p>Sur toutes vos commandes — pendant le lancement · Free delivery on all orders in Abidjan</p>
+      </div>
+      <a href="#produits" class="btn-primary">Commander maintenant</a>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Conseils & Astuces</span>
+        <h2>Blog <span class="accent">EliteFit</span></h2>
+      </div>
+      <div class="blog-grid">
+
+        <div class="blog-card blog-main">
+          <div class="blog-img blog-img-1">
+            <span class="blog-tag-pill">Débutant</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">15 Juin 2025</span>
+            <h3>5 exercices pour débuter le sport à la maison sans aucun équipement</h3>
+            <p>Pas encore d'équipement ? Pas de problème. Ces 5 exercices fondamentaux te permettront de construire une base solide…</p>
+            <a href="#" class="blog-link">Lire l'article →</a>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <div class="blog-img blog-img-2">
+            <span class="blog-tag-pill">Nutrition</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">10 Juin 2025</span>
+            <h3>Whey vs BCAA : lequel choisir pour tes objectifs ?</h3>
+            <p>Tout savoir sur ces deux compléments essentiels et comment les intégrer à ton alimentation…</p>
+            <a href="#" class="blog-link">Lire l'article →</a>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <div class="blog-img blog-img-3">
+            <span class="blog-tag-pill">Programme</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">5 Juin 2025</span>
+            <h3>Programme 30 jours : perdre du poids à la maison</h3>
+            <p>Un plan complet semaine par semaine pour brûler des calories et tonifier ton corps sans salle de sport…</p>
+            <a href="#" class="blog-link">Lire l'article →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Avis clients</span>
+        <h2>Ils ont choisi <span class="accent">EliteFit Home</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"J'ai économisé mon abonnement de salle dès le premier mois ! La barre de traction est solide et la livraison était le lendemain. Top !"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">KD</div>
+            <div><strong>Kouamé D.</strong><br/><small>Cocody, Abidjan</small></div>
+          </div>
+        </div>
+        <div class="testi-card featured">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Les bandes élastiques sont incroyables pour le full body. Je fais maintenant 4 séances par semaine chez moi. Je recommande EliteFit à toute ma famille !"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AT</div>
+            <div><strong>Aminata T.</strong><br/><small>Yopougon, Abidjan</small></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"La Whey est excellente, goût chocolat au top ! Et les supports push-up ont vraiment amélioré mes pompes. Qualité premium pour le prix."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">JB</div>
+            <div><strong>Jean-Baptiste M.</strong><br/><small>Plateau, Abidjan</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>Questions <span class="accent">fréquentes</span></h2>
+      </div>
+      <div class="faq-grid">
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>La livraison est-elle vraiment gratuite à Abidjan ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Oui ! Pendant notre période de lancement, toutes les commandes livrées à Abidjan sont entièrement gratuites, sans minimum d'achat. La livraison est effectuée sous 24h ouvrables.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>Est-ce que les équipements conviennent aux débutants ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Absolument. Tous nos équipements sont conçus pour être accessibles aux débutants tout en étant assez performants pour les sportifs confirmés. Chaque fiche produit indique le niveau recommandé.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>Quelle est la politique de retour ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Nous offrons une garantie satisfait ou remboursé de 30 jours. Si tu n'es pas satisfait de ton achat pour quelque raison que ce soit, contacte-nous et nous organisons le retour et le remboursement complet.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>Comment passer une commande ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Tu peux commander directement sur notre site via le panier, ou nous contacter via WhatsApp pour passer commande. Nous acceptons les paiements Mobile Money (Orange Money, Wave, MTN), espèces à la livraison et virement bancaire.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>Puis-je vraiment remplacer la salle de sport avec ces équipements ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Pour 80% des objectifs fitness courants (perte de poids, tonification, renforcement musculaire, cardio), oui. Nos kits permettent de travailler tous les groupes musculaires. Pour la musculation lourde avec très gros volumes de charge, des machines spécifiques restent nécessaires — mais nous conseillons toujours nos clients sur le setup optimal selon leurs besoins.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>La nutrition sportive est-elle sans danger ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Tous les compléments alimentaires que nous vendons sont certifiés et conformes aux normes internationales. Nous sélectionnons uniquement des marques reconnues. En cas de doute, consulte un médecin avant de commencer une supplémentation.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>Livrez-vous en dehors d'Abidjan ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Pour l'instant, nous livrons principalement à Abidjan (gratuitement). Des livraisons vers d'autres villes de Côte d'Ivoire sont disponibles avec des frais de port, selon la destination. Contacte-nous pour un devis personnalisé.
+          </div>
+        </div>
+
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q">
+            <span>Proposez-vous des conseils d'entraînement avec les achats ?</span>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-a">
+            Oui ! Avec chaque commande d'équipement, nous offrons un guide d'exercices PDF adapté au produit acheté. Notre blog propose également des programmes d'entraînement gratuits et des conseils nutrition hebdomadaires.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER -->
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="newsletter-box">
+          <span class="section-tag">Newsletter</span>
+          <h3>Rejoins la communauté <span class="accent">EliteFit</span></h3>
+          <p>Reçois nos conseils fitness, nos offres exclusives et nos nouveaux produits en avant-première.</p>
+          <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+            <input type="email" placeholder="Ton adresse email / Your email" required />
+            <button type="submit" class="btn-primary">S'inscrire</button>
+          </form>
+          <small>🔒 Pas de spam. Désabonnement en 1 clic.</small>
+        </div>
+
+        <div class="contact-box">
+          <span class="section-tag">Contact</span>
+          <h3>On est là pour toi</h3>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span>📱</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <p>+225 07 XX XX XX XX</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>📧</span>
+              <div>
+                <strong>Email</strong>
+                <p>contact@elitefithome.ci</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>📍</span>
+              <div>
+                <strong>Livraison</strong>
+                <p>Toute la ville d'Abidjan</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>🕒</span>
+              <div>
+                <strong>Horaires</strong>
+                <p>Lun–Sam : 8h00 – 20h00</p>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn">Instagram</a>
+            <a href="#" class="social-btn">Facebook</a>
+            <a href="#" class="social-btn">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon">EF</div>
+          <div class="logo-text">
+            <span class="logo-main">EliteFit</span>
+            <span class="logo-sub">HOME</span>
+          </div>
+        </div>
+        <p>Le sport à la maison, accessible à tous. Abidjan, Côte d'Ivoire.</p>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Boutique</h5>
+          <a href="#">Équipements</a>
+          <a href="#">Nutrition</a>
+          <a href="#">Accessoires</a>
+          <a href="#">Promotions</a>
+        </div>
+        <div class="footer-col">
+          <h5>Informations</h5>
+          <a href="#">À propos</a>
+          <a href="#">Blog</a>
+          <a href="#">FAQ</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Politique</h5>
+          <a href="#">Livraison</a>
+          <a href="#">Retours & Remboursements</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">CGV</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 EliteFit Home · Tous droits réservés · Abidjan, Côte d'Ivoire</p>
+        <div class="payment-icons">
+          <span>Orange Money</span>
+          <span>Wave</span>
+          <span>MTN</span>
+          <span>Espèces</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART TOAST -->
+  <div class="cart-toast" id="cartToast">
+    <span id="toastMsg">Produit ajouté au panier ✓</span>
+  </div>
+
+  <!-- WHATSAPP FLOATING BTN -->
+  <a href="https://wa.me/2250700000000" class="whatsapp-float" target="_blank">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
